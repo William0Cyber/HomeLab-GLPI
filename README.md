@@ -201,11 +201,6 @@ Le test échouait à l'étape du bind, avec « Strong(er) authentication require
 
 C'est un **affaiblissement de la sécurité du contrôleur de domaine**. En entreprise, je ferais l'inverse : garder la signature et passer en **LDAPS** (port 636), avec un certificat.
 
-### Plus rapidement
-
-- Le copier-coller vers la console Hyper-V tapait des caractères faux, à cause de la disposition du clavier. Passer en SSH a réglé le problème.
-- `wget` n'était pas compilé avec le support HTTPS : téléchargement fait avec `curl -LO`.
-
 ---
 
 ## Sécurité
