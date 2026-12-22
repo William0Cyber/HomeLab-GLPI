@@ -140,7 +140,7 @@ Chaque échange est tracé dans le fil du ticket : qui a fait quoi, et quand.
 
 ## Étape 6 : accès depuis les VLAN
 
-Les règles du projet 1 n'autorisaient la compta et les RH qu'à joindre le serveur AD. **GLPI était donc bloqué depuis les services.** J'ai ajouté une règle en haut des onglets COMPTA et RH :
+Dans le réseau interne, les règles du projet 1 n'autorisaient la compta et les RH qu'à joindre le serveur AD (en plus d'internet). **GLPI était donc bloqué depuis les services.** J'ai ajouté une règle en haut des onglets COMPTA et RH :
 
 | Action | Protocole | Source | Destination | Port | Rôle |
 |---|---|---|---|---|---|
