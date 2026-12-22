@@ -74,7 +74,7 @@ Deuxième projet de mon homelab. J'ai ajouté au [réseau de la PME du projet 1]
 
 **Ce qui est installé :** `apache2`, `mariadb-server` et PHP avec les extensions dont GLPI a besoin (`php-mysql`, `php-ldap`, `php-gd`, `php-intl`, `php-xml`, `php-mbstring`, `php-zip`, `php-bcmath`, `php-curl`).
 
-Pour m'y retrouver, je l'ai vu comme un restaurant : **Apache** est le serveur en salle, qui reçoit la demande du navigateur et rapporte la page. **PHP** est le cuisinier, qui prépare la page. **MariaDB** est la réserve, où sont rangés les tickets, les PC et les utilisateurs.
+Pour bien comprendre qui fait quoi, je me suis représenté ça comme un restaurant : **Apache** est le serveur en salle, qui reçoit la demande du navigateur et rapporte la page. **PHP** est le cuisinier, qui prépare la page. **MariaDB** est la réserve, où sont rangés les tickets, les PC et les utilisateurs.
 
 **Sécurisation de MariaDB :** `mariadb-secure-installation` supprime les utilisateurs anonymes, interdit la connexion root à distance et supprime la base de test.
 
@@ -205,7 +205,7 @@ C'est un **affaiblissement de la sécurité du contrôleur de domaine**. En entr
 
 ## Sécurité
 
-- Aucun mot de passe dans ce dépôt ni sur les captures. Les mots de passe du labo sont dans un gestionnaire de mots de passe.
+- Aucun mot de passe dans ce dépôt ni sur les captures (celui de la base apparaît masqué).
 - Root désactivé sur Debian, administration par `sudo` et SSH.
 - Base MariaDB sécurisée, compte dédié limité à la base `glpi` et à `localhost`.
 - Fichier d'installation supprimé, comptes GLPI par défaut désactivés, mot de passe du super-admin changé.
