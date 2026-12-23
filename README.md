@@ -59,12 +59,11 @@ Deuxième projet de mon homelab. J'ai ajouté au [réseau de la PME du projet 1]
 
 ## Étape 1 : serveur Debian
 
-- VM génération 2. Le démarrage sécurisé est **conservé**, avec le modèle « Autorité de certification UEFI Microsoft » : le modèle Windows par défaut empêche Linux de démarrer.
 - Installation **sans bureau**, avec seulement le serveur SSH et les utilitaires standard. Un serveur sans interface graphique est plus léger et expose moins de choses.
-- **Compte root désactivé** (mot de passe root laissé vide à l'installation) : l'administration passe par un utilisateur `sysadmin` et `sudo`. J'ai évité `admin`, le premier nom testé par les attaques par force brute.
+- **Compte root désactivé** : l'administration passe par un utilisateur `sysadmin` et `sudo`. J'ai évité `admin`, le premier nom testé par les attaques par force brute.
 - **Adresse IP fixe** dans `/etc/network/interfaces`, carte `eth0` en `static` : `10.0.0.20/24`, passerelle `10.0.0.1`. Un serveur ne doit jamais changer d'adresse.
 - Le DNS reste le serveur AD (10.0.0.10), vérifié dans `/etc/resolv.conf`.
-- Administration à distance en **SSH** depuis un poste Windows (`ssh sysadmin@10.0.0.20`), comme on le fait en entreprise.
+- Administration à distance en **SSH** depuis un poste Windows (`ssh sysadmin@10.0.0.20`).
 
 ![ip a et ping](images/01-ip-fixe-ping.png)
 
@@ -73,8 +72,6 @@ Deuxième projet de mon homelab. J'ai ajouté au [réseau de la PME du projet 1]
 ## Étape 2 : pile LAMP et base de données
 
 **Ce qui est installé :** `apache2`, `mariadb-server` et PHP avec les extensions dont GLPI a besoin (`php-mysql`, `php-ldap`, `php-gd`, `php-intl`, `php-xml`, `php-mbstring`, `php-zip`, `php-bcmath`, `php-curl`).
-
-Pour bien comprendre qui fait quoi, je me suis représenté ça comme un restaurant : **Apache** est le serveur en salle, qui reçoit la demande du navigateur et rapporte la page. **PHP** est le cuisinier, qui prépare la page. **MariaDB** est la réserve, où sont rangés les tickets, les PC et les utilisateurs.
 
 **Sécurisation de MariaDB :** `mariadb-secure-installation` supprime les utilisateurs anonymes, interdit la connexion root à distance et supprime la base de test.
 
