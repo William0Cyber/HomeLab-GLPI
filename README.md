@@ -118,8 +118,6 @@ Le but : que les employés se connectent à GLPI avec leur compte du domaine, sa
 
 **Résultat :** Julie se connecte avec `j.martin` et son mot de passe du domaine. GLPI crée sa fiche tout seul et lui donne le profil **Self-Service** : elle peut demander de l'aide et suivre ses tickets, sans accès à l'administration ni au parc.
 
-> ⚠️ **Limite assumée :** pour que le test passe, j'ai dû assouplir la signature LDAP exigée par Windows Server 2025 (voir les problèmes rencontrés). C'est un compromis de labo, pas une configuration de production.
-
 ---
 
 ## Étape 5 : cycle de vie d'un ticket
