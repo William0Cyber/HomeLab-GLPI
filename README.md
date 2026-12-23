@@ -2,7 +2,7 @@
 
 Deuxième projet de mon homelab. J'ai ajouté au [réseau de la PME du projet 1](https://github.com/William0Cyber/HomeLab-Reseau-PME) un serveur Linux qui héberge **GLPI**, l'outil de tickets et d'inventaire très utilisé dans les PME et les collectivités en France. Les employés s'y connectent avec leur compte Active Directory, ouvrent des tickets, et chaque PC remonte tout seul sa fiche dans l'inventaire.
 
-**Compétences mises en œuvre :** Debian · ligne de commande Linux · SSH · Apache · MariaDB · PHP · GLPI · LDAP / Active Directory · GPO · pfSense · tcpdump · diagnostic réseau
+**Compétences mises en œuvre :** Debian · SSH · Apache · MariaDB · PHP · GLPI · LDAP / Active Directory · GPO · pfSense · tcpdump · diagnostic réseau
 
 ---
 
@@ -128,8 +128,6 @@ Le but : que les employés se connectent à GLPI avec leur compte du domaine, sa
 2. **Le technicien** s'attribue le ticket (statut « En cours »), puis ajoute un suivi pour la prévenir.
 3. Il ajoute la **solution** : le ticket passe en « Résolu ».
 
-Chaque échange est tracé dans le fil du ticket : qui a fait quoi, et quand.
-
 ![Ticket de Julie](images/05-ticket-julie.png)
 ![Ticket résolu](images/06-ticket-resolu.png)
 
@@ -213,7 +211,6 @@ C'est un **affaiblissement de la sécurité du contrôleur de domaine**. En entr
 
 ## Ce que j'ai appris
 
-- Un serveur Linux s'administre en ligne de commande et à distance. Le SSH m'a fait gagner beaucoup de temps.
 - Une application web repose sur plusieurs briques : le serveur web, le langage et la base de données. Quand ça casse, il faut savoir laquelle regarder.
 - Chaque application a son propre compte, avec le strict minimum de droits : un compte pour la base, un autre pour lire l'annuaire.
 - Ajouter un serveur à un réseau segmenté, c'est aussi revoir les règles du pare-feu. Sinon, personne n'y accède.
