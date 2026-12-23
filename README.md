@@ -59,9 +59,9 @@ Deuxième projet de mon homelab. J'ai ajouté au [réseau de la PME du projet 1]
 
 ## Étape 1 : serveur Debian
 
-- Installation **sans bureau**, avec seulement le serveur SSH et les utilitaires standard. Un serveur sans interface graphique est plus léger et expose moins de choses.
-- **Compte root désactivé** : l'administration passe par un utilisateur `sysadmin` et `sudo`. J'ai évité `admin`, le premier nom testé par les attaques par force brute.
-- **Adresse IP fixe** dans `/etc/network/interfaces`, carte `eth0` en `static` : `10.0.0.20/24`, passerelle `10.0.0.1`. Un serveur ne doit jamais changer d'adresse.
+- Installation **sans interface graphique**, avec seulement le serveur SSH : plus léger et moins exposé.
+- **Root désactivé** : j'administre avec un compte `sysadmin` et `sudo`.
+- **Adresse IP fixe** dans `/etc/network/interfaces`, carte `eth0` en `static` : `10.0.0.20/24`, passerelle `10.0.0.1`.
 - Le DNS reste le serveur AD (10.0.0.10), vérifié dans `/etc/resolv.conf`.
 - Administration à distance en **SSH** depuis un poste Windows (`ssh sysadmin@10.0.0.20`).
 
